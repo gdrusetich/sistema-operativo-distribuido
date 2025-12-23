@@ -188,7 +188,7 @@ int iniciar_servidor(char* puerto)
 	}
 
 	freeaddrinfo(servinfo);
-	log_info(logger, "Listo para escuchar a mi cliente");
+	log_info(logger, "Iniciando kernel...");
 
 	return socket_servidor;
 }
