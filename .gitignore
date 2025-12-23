@@ -3,5 +3,4 @@ obj/
 *.log
 *.o
 *.dat
-filesystem/
 .vscode/
